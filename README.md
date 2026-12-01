@@ -1,5 +1,3 @@
-# AI-work
-
 # White Wine Quality
 
 ## Run the notebook
